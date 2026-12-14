@@ -67,15 +67,15 @@
       "items": [
         {
           "title": "Assistant professor",
-          "subtitle": "Your College Name",
-          "period": "2019 - Present",
-          "description": "Teach Machine Learning and Data Structures; coordinate final-year projects."
+          "subtitle": "G H Raisoni College of Engineering and Management Jalgaon",
+          "period": "2024 - Present",
+          "description": "Teach Communication Skills."
         },
         {
-          "title": "Assistant Professor",
-          "subtitle": "Previous College",
-          "period": "2013 - 2019",
-          "description": "Taught programming in C, Java and Python to first- and second-year students."
+          "title": "Corporate Trainer",
+          "subtitle": "Infosys BPM Ltd Pune",
+          "period": "2021 to 2023",
+          "description": "Communication, soft skills, Basic grammar, aptitude, workplace Skills."
         }
       ]
     },
@@ -87,16 +87,16 @@
       "body": "",
       "items": [
         {
-          "title": "Ph.D. in Computer Science",
-          "subtitle": "University Name",
-          "period": "2018",
-          "description": "Thesis on adaptive learning systems."
+          "title": "Master's in Law LLM)",
+          "subtitle": "Sandip University Nasik",
+          "period": "2020",
+          "description": "Thesis on Corporate Social Responsibility."
         },
         {
-          "title": "M.Tech in Computer Science",
-          "subtitle": "University Name",
-          "period": "2012",
-          "description": ""
+          "title": "Certified Corporate Trainer ",
+          "subtitle": "Bodidh Training Solutions",
+          "period": "2007",
+          "description": "Conducted Corporate Communication Skills Trainings"
         }
       ]
     },
@@ -108,26 +108,26 @@
       "body": "",
       "items": [
         {
-          "title": "Machine Learning",
-          "description": "Supervised and unsupervised learning with weekly Python labs.",
+          "title": "Public Speaking",
+          "description": "Facilitative Trainings for Students and professionals.",
           "link": "",
           "tags": [
-            "B.Tech",
-            "Semester 6"
+            "",
+            ""
           ]
         },
         {
-          "title": "Data Structures",
-          "description": "Arrays to graphs, taught through visual problem solving.",
-          "link": "",
+          "title": "Emotional Intelligence",
+          "description": "What is EQ, Why is developing EQ Important for professional success.",
+
           "tags": [
-            "B.Tech",
-            "Semester 3"
+            "BBA",
+            "Semester 4"
           ]
         },
         {
-          "title": "AI Tools for Teachers",
-          "description": "A faculty workshop on using AI assistants in everyday teaching.",
+          "title": "English Proficiency and professional skills",
+          "description": "A Value added course for BBA and MBA students",
           "link": "",
           "tags": [
             "Workshop"
@@ -143,14 +143,14 @@
       "body": "",
       "items": [
         {
-          "title": "Personalised Feedback with Large Language Models in Programming Courses",
-          "subtitle": "International Conference on Computing Education",
-          "year": "2025",
-          "link": ""
+          "title": "Passenger Aviation as a Catalyst for Tourism Development, Hospitality Innovation, and Entrepreneurial Growth: A Case Study of the Jalgaon Region",
+          "subtitle": "International Journal of Creative Research Thoughts",
+          "year": "April 2026",
+          "link": "https://ijcrt.org/fulltext.php?paper=IJCRTBQ02005"
         },
         {
-          "title": "Predicting Student Drop-out with Learning Analytics",
-          "subtitle": "Journal of Educational Technology",
+          "title": "",
+          "subtitle": "",
           "year": "2022",
           "link": ""
         }
@@ -172,12 +172,12 @@
           "label": "Students taught"
         },
         {
-          "value": "15",
+          "value": "08",
           "label": "Research papers"
         },
         {
-          "value": "40",
-          "label": "Projects guided"
+          "value": "8 Projects,
+          "label": "Guided"
         }
       ]
     },
