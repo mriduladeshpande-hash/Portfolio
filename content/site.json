@@ -42,7 +42,7 @@
       "type": "text",
       "title": "About Me",
       "visible": true,
-      "body": "I teach Communication Skills and Employability Skills to UG and PG courses, with 12 years of teaching experience. My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
+      "body": "I teach Communication  Skills and Employability Skills to UG and PG courses, with 12 years of teaching experience. My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
       "items": []
     },
     {
@@ -52,10 +52,10 @@
       "visible": true,
       "body": "",
       "items": [
-        "Machine Learning",
+        "Management Principles",
         "AI in Education",
-        "Natural Language Processing",
-        "Learning Analytics"
+        "Learning and development",
+        "Communication Skills"
       ]
     },
     {
@@ -66,7 +66,7 @@
       "body": "",
       "items": [
         {
-          "title": "Associate Professor",
+          "title": "Assistant professor",
           "subtitle": "Your College Name",
           "period": "2019 - Present",
           "description": "Teach Machine Learning and Data Structures; coordinate final-year projects."
