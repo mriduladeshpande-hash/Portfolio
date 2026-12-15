@@ -2,6 +2,7 @@
 // Edit content/site.json to change text, sections, order, colours and layout.
 
 import Hero3D from "./Hero3D";
+import { OrbitHero } from "./ui/orbit-cards-hero";
 
 const FONTS = {
   modern: 'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
@@ -53,37 +54,17 @@ function Avatar({ p }) {
 }
 
 function Hero({ p, t }) {
-  const effect = ["particles", "globe", "waves", "shapes", "spline"].includes(t.effect3d) ? t.effect3d : "none";
-  const cls = "hero" + (effect !== "none" ? " hero-3d" : "") + (effect === "spline" ? " hero-spline" : "");
   return (
-    <section className={cls} id="top">
-      {effect !== "none" && (
-        <Hero3D effect={effect} spline={t.spline} primary={t.primary} accent={t.accent} dark={t.background === "dark"} />
-      )}
-      <div className="wrap hero-inner">
-        <div className="hero-text">
-          {p.institution && <div className="eyebrow">{p.institution}</div>}
-          <h1>{p.name}</h1>
-          {p.role && <div className="role">{p.role}</div>}
-          {p.tagline && <p className="tagline">{p.tagline}</p>}
-          <div className="hero-actions">
-            {p.ctaText && (
-              <Link className="btn btn-primary" href={p.ctaLink || "#contact"}>
-                {p.ctaText}
-              </Link>
-            )}
-            {(p.links || []).map((l, i) => (
-              <Link key={i} className="btn btn-ghost" href={l.url}>
-                {l.label}
-              </Link>
-            ))}
-          </div>
-        </div>
-        <div className="hero-media">
-          <Avatar p={p} />
-        </div>
-      </div>
-    </section>
+    <OrbitHero
+      brand={p.name}
+      titleLine1="Communication with clarity"
+      titleLine2="Confidence for success."
+      subtitle={`${p.role || "Communication Skills Faculty"}\n${p.institution || "Empowering career-ready learners."}`}
+      primaryCta={p.ctaText || "Explore profile"}
+      secondaryCta="Get in touch"
+      profileImage={p.photo}
+      ringSeconds={46}
+    />
   );
 }
 
